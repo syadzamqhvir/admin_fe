@@ -1,0 +1,526 @@
+
+
+  /* Dashboard-specific styles */
+  .dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+
+  .welcome-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .welcome-text h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .welcome-text p {
+    color: #6B7280;
+    margin: 0;
+    font-size: 0.9rem;
+  }
+
+  .user-profile {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: white;
+    padding: 0.75rem 1rem;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+
+  .user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+  }
+
+  .search-section {
+    position: relative;
+    max-width: 400px;
+  }
+
+  .search-input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 3rem;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    font-size: 0.9rem;
+    background: white;
+    transition: all 0.3s ease;
+  }
+
+  .search-input:focus {
+    outline: none;
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+  }
+
+  .search-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9CA3AF;
+  }
+
+  /* New Courses Section */
+  .section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 2rem 0 1rem 0;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0;
+  }
+
+  .view-all-btn {
+    color: #8B5CF6;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+  }
+
+  .courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .course-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 1px solid #F3F4F6;
+  }
+
+  .course-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  }
+
+  .course-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .course-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: white;
+  }
+
+  .course-icon.writing { background: linear-gradient(135deg, #F59E0B, #D97706); }
+  .course-icon.testing { background: linear-gradient(135deg, #10B981, #059669); }
+  .course-icon.photo { background: linear-gradient(135deg, #3B82F6, #2563EB); }
+
+  .course-info h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0 0 0.25rem 0;
+  }
+
+  .course-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-size: 0.8rem;
+    color: #6B7280;
+  }
+
+  .course-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+
+  .course-rating .star {
+    color: #FCD34D;
+  }
+
+  /* Main Dashboard Grid */
+  .dashboard-main {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+
+  /* Hours Activity Chart */
+  .activity-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+  }
+
+  .activity-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .activity-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0;
+  }
+
+  .activity-period {
+    background: #F3F4F6;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+
+  .activity-stats {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #F0F9FF;
+    border-radius: 12px;
+  }
+
+  .trend-icon {
+    color: #059669;
+  }
+
+  .chart-container {
+    height: 200px;
+    background: linear-gradient(135deg, #F8FAFC 0%, #EEF2FF 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6B7280;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Mock chart bars */
+  .chart-bars {
+    display: flex;
+    align-items: end;
+    gap: 8px;
+    height: 120px;
+  }
+
+  .chart-bar {
+    width: 20px;
+    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+    border-radius: 4px 4px 0 0;
+    position: relative;
+  }
+
+  .chart-bar:nth-child(1) { height: 60%; }
+  .chart-bar:nth-child(2) { height: 40%; }
+  .chart-bar:nth-child(3) { height: 80%; }
+  .chart-bar:nth-child(4) { height: 90%; }
+  .chart-bar:nth-child(5) { height: 70%; }
+  .chart-bar:nth-child(6) { height: 95%; }
+  .chart-bar:nth-child(7) { height: 65%; }
+
+  /* Course Progress */
+  .course-progress-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .progress-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #F3F4F6;
+  }
+
+  .progress-item:last-child {
+    border-bottom: none;
+  }
+
+  .progress-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    color: white;
+  }
+
+  .progress-icon.design { background: linear-gradient(135deg, #8B5CF6, #7C3AED); }
+  .progress-icon.dev { background: linear-gradient(135deg, #EF4444, #DC2626); }
+
+  .progress-info {
+    flex: 1;
+  }
+
+  .progress-info h4 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0 0 0.25rem 0;
+  }
+
+  .progress-info p {
+    font-size: 0.8rem;
+    color: #6B7280;
+    margin: 0;
+  }
+
+  .progress-percentage {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1F2937;
+  }
+
+  /* Right Sidebar */
+  .right-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .sidebar-card {
+    background: white;
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .sidebar-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0 0 1rem 0;
+  }
+
+  /* Calendar */
+  .calendar-header {
+    display: flex;
+    justify-content: between;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+
+  .calendar-nav {
+    background: none;
+    border: none;
+    color: #6B7280;
+    cursor: pointer;
+    padding: 0.25rem;
+  }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.25rem;
+    text-align: center;
+  }
+
+  .calendar-day {
+    padding: 0.5rem;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .calendar-day.today {
+    background: #8B5CF6;
+    color: white;
+  }
+
+  .calendar-day:hover {
+    background: #F3F4F6;
+  }
+
+  /* Assignments */
+  .assignment-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #F3F4F6;
+  }
+
+  .assignment-item:last-child {
+    border-bottom: none;
+  }
+
+  .assignment-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+  }
+
+  .assignment-info {
+    flex: 1;
+  }
+
+  .assignment-info h5 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #1F2937;
+    margin: 0 0 0.25rem 0;
+  }
+
+  .assignment-info p {
+    font-size: 0.75rem;
+    color: #6B7280;
+    margin: 0;
+  }
+
+  .assignment-status {
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-weight: 500;
+  }
+
+  .status-progress {
+    background: #FEF3C7;
+    color: #D97706;
+  }
+
+  .status-completed {
+    background: #D1FAE5;
+    color: #059669;
+  }
+
+  .status-upcoming {
+    background: #DBEAFE;
+    color: #2563EB;
+  }
+
+  /* Premium Banner */
+  .premium-banner {
+    background: linear-gradient(135deg, #8B5CF6, #7C3AED);
+    border-radius: 16px;
+    padding: 1.5rem;
+    color: white;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .premium-banner::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+  }
+
+  .premium-banner h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+  }
+
+  .premium-banner p {
+    font-size: 0.8rem;
+    margin: 0 0 1rem 0;
+    opacity: 0.9;
+  }
+
+  .premium-btn {
+    background: white;
+    color: #8B5CF6;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .premium-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  }
+
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    .dashboard-main {
+      grid-template-columns: 1fr;
+    }
+
+    .courses-grid {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+  }
+
+  @media (max-width: 768px) {
+    .dashboard-header {
+      flex-direction: column;
+      gap: 1rem;
+      align-items: stretch;
+    }
+
+    .welcome-section {
+      justify-content: space-between;
+    }
+
+    .courses-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .activity-header {
+      flex-direction: column;
+      gap: 1rem;
+      align-items: stretch;
+    }
+  }
